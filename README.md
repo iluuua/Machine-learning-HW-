@@ -1,2 +1,2 @@
-# Machine-learning-HW-
+# Machine-learning-HWs
 My homework assignments completed 
